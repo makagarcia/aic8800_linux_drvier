@@ -1,3 +1,9 @@
+# Compatibility flags for kernel 6.14+
+ccflags-y += -Wno-error
+ccflags-y += -Wno-missing-prototypes
+ccflags-y += -Wno-missing-declarations
+ccflags-y += -w
+
 CONFIG_USB_SUPPORT =y
 CONFIG_RFTEST =y
 CONFIG_USB_BT =y

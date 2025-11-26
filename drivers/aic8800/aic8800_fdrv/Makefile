@@ -1,3 +1,12 @@
+# Compatibility flags for kernel 6.14+
+ccflags-y += -Wno-error
+ccflags-y += -Wno-missing-prototypes
+ccflags-y += -Wno-missing-declarations  
+ccflags-y += -Wno-incompatible-pointer-types
+ccflags-y += -Wno-discarded-qualifiers
+ccflags-y += -Wno-restrict
+ccflags-y += -w
+
 EXTRA_CFLAGS += $(USER_EXTRA_CFLAGS)
 EXTRA_CFLAGS += -Wno-implicit-fallthrough
 #EXTRA_CFLAGS += -Wno-unused-variable
